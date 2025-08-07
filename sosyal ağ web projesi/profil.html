@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kullanıcı Profil Sayfası</title>
+    <link rel="stylesheet" href="stylesprofil.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Profil Sayfası Başlangıcı -->
+    <div class="profile-container">
+        <div class="profile-header">
+            <img src="profile-pic.jpg" alt="Profil Resmi" class="profile-img">
+            <h1>İBRAHİM ÇİÇEK</h1>
+            <p>@ibrahimcck</p>
+        </div>
+
+        <div class="profile-bio">
+            <h2>Hakkımda</h2>
+            <p>Merhaba! Ben İbrahim, bilgisayar programcılığı öğrencisiyim Ankara Üniversitesinde okuyorum. Kod yazmayı seviyorum.</p>
+        </div>
+
+        <div class="social-links">
+            <h3>Sosyal Medya Bağlantıları</h3>
+            <ul>
+                <li><a href="https://www.instagram.com/ibrahim.cicek.qq/?igsh=MXhyYXZuemg5bHNrZg==" target="_blank">İnstagram</a></li>
+                <li><a href="https://twitter.com/Ibrahim10307495" target="_blank">Twitter</a></li>
+                <li><a href="https://github.com/TRibrahimcck" target="_blank">GitHub</a></li>
+                <li><a href="https://linkedin.com/in/ibrahim-çiçek-4a5540226" target="_blank">LinkedIn</a></li>
+            </ul>
+        </div>
+
+        <div class="contact-form">
+            <h3>Bana Ulaşın</h3>
+            <form action="submit_form.php" method="POST">
+                <label for="name">Adınız:</label>
+                <input type="text" id="name" name="name" placeholder="Adınızı girin" required>
+
+                <label for="email">E-posta:</label>
+                <input type="email" id="email" name="email" placeholder="E-posta adresinizi girin" required>
+
+                <label for="message">Mesajınız:</label>
+                <textarea id="message" name="message" placeholder="Mesajınızı buraya yazın..." required></textarea>
+
+                <button type="submit">Gönder</button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- JavaScript dosyasını buraya ekleyebilirsiniz -->
+    <script src="scriptprofil.js"></script>
+</body>
+</html>

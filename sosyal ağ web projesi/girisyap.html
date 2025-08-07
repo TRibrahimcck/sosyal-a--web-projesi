@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kullanıcı Giriş Sayfası</title>
+    <link rel="stylesheet" href="stylesgiris.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="login-container">
+        <h2>Kullanıcı Girişi</h2>
+        
+        <!-- Giriş Formu -->
+        <form id="loginForm" action="login.php" method="POST" form action="giris.php" method="POST">
+            <div class="input-group">
+                <label for="username">Kullanıcı Adı:</label>
+                <input type="text" id="username" name="username" placeholder="Kullanıcı adınızı girin" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="password">Şifre:</label>
+                <input type="password" id="password" name="password" placeholder="Şifrenizi girin" required>
+            </div>
+
+            <button type="submit">Giriş Yap</button>
+            
+            <div class="signup-link">
+                <p>Hesabınız yok mu? <a href="uyeol.html">Kayıt Ol</a></p>
+            </div>
+        </form>
+    </div>
+
+    <script src="scriptgiris.js"></script>
+</body>
+</html>

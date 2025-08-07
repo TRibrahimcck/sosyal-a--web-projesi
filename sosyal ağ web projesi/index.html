@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAPPY COMPANY</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <h1>HAPPY COMPANY</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Ana Sayfa</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="#">Mesajlar</a></li>
+                <li><a href="#">Çıkış</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- Profil Bölümü -->
+        <div class="profile">
+            <img src="profile-pic.jpg" alt="Profil Resmi" class="profile-pic">
+            <h2>İBRAHİM ÇİÇEK</h2>
+            <p>@ibrahimcck</p>
+            <button class="edit-profile">Profili Düzenle</button>
+        </div>
+
+        <!-- Paylaşım Yapma -->
+        <div class="post-section">
+            <h3>Yeni Paylaşım Yap</h3>
+            <form id="postForm">
+                <textarea id="postContent" placeholder="Bir şeyler yazın..." required></textarea>
+                <button type="submit">Paylaş</button>
+            </form>
+
+            <div class="posts">
+                <div class="post">
+                    <p>Herkese Merhaba Arkadaşlar </p>
+                </div>
+                <div class="post">
+                    <p>Herkese İyi Günler Dilerim...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sohbet Bölümü -->
+        <div class="chat-section">
+            <h3>Mesajlaşma</h3>
+            <div class="messages">
+                <div class="message">
+                    <strong>Ali:</strong> Merhaba Ahmet! Nasılsın?
+                </div>
+                <div class="message">
+                    <strong>Ahmet:</strong> Merhaba Ali, iyiyim teşekkürler. Sen nasılsın?
+                </div>
+            </div>
+
+            <form id="messageForm">
+                <textarea id="messageContent" placeholder="Mesajınızı yazın..." required></textarea>
+                <button type="submit">Gönder</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
